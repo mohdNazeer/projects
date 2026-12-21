@@ -1,0 +1,22 @@
+#message-container{
+    align-items: normal;
+    flex-direction: column;
+    width:fit-content;
+    padding: 5px;
+    margin-inline: 5px;
+    margin-block: 5px;
+    border-radius: 5px;
+    /* border: 1px solid black; */
+}
+#message-container-sec2{
+    gap:10px;
+    /* border:1px solid red; */
+}
+.right{
+    align-self: flex-end;
+    background-color: #a5e679;
+}
+.left{
+    align-self: flex-start;
+    background-color: white;
+}

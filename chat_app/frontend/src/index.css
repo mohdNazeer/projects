@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.button {
+    width: 60px;
+    height: 30px;
+    background-color: #02933c;
+    border: none;
+    border-radius: 3px;
+    color: white;
+}
+
+#root {
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    background-color: #EADFD0;
+}
+
+p {
+    font-size: 0.875rem;
+}
+
+@media(min-width:1024px) {
+    html {
+        font-size: 112.5%;
+    }
+    input,button{
+        font-size: inherit;
+    }
+    h3{
+        font-size: 1.30rem;
+    }
+    p{
+        font-size: 1.20rem ;
+    }
+    .button {
+        width: 85px;
+        height: 40px;
+    }
+}

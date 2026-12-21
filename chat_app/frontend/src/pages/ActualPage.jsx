@@ -5,7 +5,7 @@ import { useState, useEffect } from "react"
 import { useRef } from "react";
 import Message from "../components/Message"
 import "./ActualPage.css"
-const socket = io("http://localhost:3000")
+const socket = io("https://chat-app-backend-9w75.onrender.com")
 const ActualPage = () => {
     const isTypingRef = useRef(false);
     const timerRef = useRef(null);

@@ -1,5 +1,5 @@
 import {Route,Routes} from "react-router-dom"
-import LoginPage from "./pages/loginPage"
+import LoginPage from "./pages/LoginPage"
 import ActualPage from "./pages/ActualPage"
 
 const App = () => {

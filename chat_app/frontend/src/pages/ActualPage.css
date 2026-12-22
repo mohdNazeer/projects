@@ -6,7 +6,7 @@
     border-radius: 5px;
 }
 #upper-section{
-    height: 10%;
+    height: 8%;
     justify-content: space-between;
     padding-inline: 5px ;
     background-color: white;
@@ -27,14 +27,14 @@ p{
     font-weight: bold;
 }
 #main-section{
-    height:80%;
+    height:70%;
     flex-direction: column;
     padding-top: 5px;
     overflow: scroll;
     scrollbar-width: none;
 }
 #lower-section{
-    height: 15%;
+    height: 12%;
     justify-content: center;
     background-color: white;
     border-bottom-left-radius: 5px;

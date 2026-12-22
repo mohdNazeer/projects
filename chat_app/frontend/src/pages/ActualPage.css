@@ -1,5 +1,5 @@
 #actual-container{
-    height:90vh;
+    height:85vh;
     width:92vw;
     box-shadow: 0 10px 25px rgba(0,0,0,0.15);
     border:1px solid #e5e7eb;
@@ -27,7 +27,7 @@ p{
     font-weight: bold;
 }
 #main-section{
-    height:70%;
+    height:80%;
     flex-direction: column;
     padding-top: 5px;
     overflow: scroll;
